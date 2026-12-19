@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# WP-CLI for this theme's LocalWP site, from any terminal (no Local site shell needed).
+#
+#   tools/wp option get home
+#   tools/wp eval-file tools/seed/apply.php seed/site.json --dry-run
+#
+# Finds the site in Local's registry (sites.json) by this theme's path, then
+# runs Local's bundled WP-CLI with the site's PHP version and php.ini (which
+# points at the site's MySQL socket). The site must be running in Local.
+# Falls back to `wp` on PATH (e.g. inside Local's site shell).
+# Override with SDBX_WP="/path/to/wp" if your setup differs.
+set -euo pipefail
+
+theme_dir="$(cd "$(dirname "$0")/.." && pwd)"
+public_dir="$(cd "$theme_dir/../../.." && pwd)" # app/public
+site_dir="$(cd "$public_dir/../.." && pwd)"     # the Local site folder
+
+if [ -n "${SDBX_WP:-}" ]; then
+	exec "$SDBX_WP" --path="$public_dir" "$@"
+fi
+
+local_data="$HOME/Library/Application Support/Local"
+sites_json="$local_data/sites.json"
+phar="/Applications/Local.app/Contents/Resources/extraResources/bin/wp-cli/wp-cli.phar"
+
+if [ -f "$sites_json" ] && [ -f "$phar" ]; then
+	# Prints "<site id> <php version>" for the site whose path is ours.
+	read -r site_id php_version < <(SITE_DIR="$site_dir" SITES_JSON="$sites_json" node -e '
+		const sites = require(process.env.SITES_JSON)
+		const home = require("os").homedir()
+		for (const [id, s] of Object.entries(sites)) {
+			const p = String(s.path || "").replace(/^~/, home)
+			if (p === process.env.SITE_DIR) { console.log(id, s.services?.php?.version || ""); break }
+		}
+	' || true)
+
+	if [ -n "${site_id:-}" ]; then
+		php_bin="$(ls -d "$local_data"/lightning-services/php-"$php_version"+*/bin/darwin*/bin/php 2>/dev/null | head -1 || true)"
+		php_ini="$local_data/run/$site_id/conf/php/php.ini"
+		if [ -x "$php_bin" ] && [ -f "$php_ini" ]; then
+			exec "$php_bin" -c "$php_ini" "$phar" --path="$public_dir" "$@"
+		fi
+		echo "tools/wp: found Local site $site_id but not PHP $php_version or its php.ini. Is the site running?" >&2
+	fi
+fi
+
+if command -v wp >/dev/null 2>&1; then
+	exec wp --path="$public_dir" "$@"
+fi
+
+echo "tools/wp: could not find WP-CLI for $site_dir. Start the site in Local, or set SDBX_WP." >&2
+exit 2

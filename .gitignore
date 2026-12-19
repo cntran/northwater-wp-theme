@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output (rebuilt with npm run build; pushed by LocalWP from disk)
+assets/dist/
+dist/
+*.zip
+
+# Build scratch files
+.build/
+
+# Tooling caches
+.phpunit.cache/
+.phpcs-cache
+.eslintcache
+*.log
+
+# Local / personal
+.claude/settings.local.json
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/

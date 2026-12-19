@@ -1,0 +1,40 @@
+{
+    "key": "group_sdbx_project",
+    "title": "Project",
+    "fields": [
+        {
+            "key": "field_sdbx_project_donate_link",
+            "label": "Donate link",
+            "name": "donate_link",
+            "type": "link",
+            "instructions": "Where \"Donate now\" goes for this project. Leave empty to use the header's Donate button link (Site Settings).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "project"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "side",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Fields for the project post type.",
+    "show_in_rest": 0,
+    "modified": 1797565070
+}

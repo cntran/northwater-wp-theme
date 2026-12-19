@@ -1,0 +1,831 @@
+{
+    "options": {
+        "blogname": "Northwater Conservancy",
+        "blogdescription": "Protecting mountain lakes and forests for everyone",
+        "permalink_structure": "/%postname%/",
+        "show_on_front": "page",
+        "page_on_front": "@page:home",
+        "page_for_posts": "@page:news"
+    },
+    "media": [
+        {
+            "slug": "hero-snow-lake",
+            "file": "media/hero-snow-lake.jpg",
+            "alt": "Snow-capped peaks rising above a deep blue mountain lake"
+        },
+        {
+            "slug": "hero-cliff-lake",
+            "file": "media/hero-cliff-lake.jpg",
+            "alt": "A forested cliff dropping to a calm blue lake"
+        },
+        {
+            "slug": "valley-lake",
+            "file": "media/valley-lake.jpg",
+            "alt": "A still lake reflecting the mountains around it"
+        },
+        {
+            "slug": "hero-still-lake",
+            "file": "media/hero-still-lake.jpg",
+            "alt": "A round crater lake ringed by forest"
+        },
+        {
+            "slug": "crater-lake",
+            "file": "media/crater-lake.jpg",
+            "alt": "A lake in a forested valley under a cloudy sky"
+        },
+        {
+            "slug": "lakeside-hiker",
+            "file": "media/lakeside-hiker.jpg",
+            "alt": "A hiker in a red jacket looking out over a mountain lake"
+        },
+        {
+            "slug": "old-growth-forest",
+            "file": "media/old-growth-forest.jpg",
+            "alt": "Moss-covered trees and fallen logs in an old-growth forest"
+        },
+        {
+            "slug": "kayaker",
+            "file": "media/kayaker.jpg",
+            "alt": "A kayaker paddling across open water"
+        },
+        {
+            "slug": "ridge-trail",
+            "file": "media/ridge-trail.jpg",
+            "alt": "A group of hikers on a mountain ridge trail at golden hour"
+        },
+        {
+            "slug": "snowy-peaks",
+            "file": "media/snowy-peaks.jpg",
+            "alt": "Snowy mountain peaks above a glacial valley"
+        },
+        {
+            "slug": "forest-trail",
+            "file": "media/forest-trail.jpg",
+            "alt": "A rocky stream running through green forest"
+        },
+        {
+            "slug": "harbor",
+            "file": "media/harbor.jpg",
+            "alt": "A young tree on the shore of a calm bay"
+        },
+        {
+            "slug": "kayak-shore",
+            "file": "media/kayak-shore.jpg",
+            "alt": "Looking down a kayak at clear blue water and a distant island"
+        },
+        {
+            "slug": "rolling-hills",
+            "file": "media/rolling-hills.jpg",
+            "alt": "Rolling green hills under a wide sky"
+        },
+        {
+            "slug": "heron-marsh",
+            "file": "media/heron-marsh.jpg",
+            "alt": "A wetland at sunset with clouds reflected in the water"
+        },
+        {
+            "slug": "flooded-tree",
+            "file": "media/flooded-tree.jpg",
+            "alt": "A single tree standing in still floodwater"
+        },
+        {
+            "slug": "kayak-lake",
+            "file": "media/kayak-lake.jpg",
+            "alt": "The bow of a red kayak on a lake under a cloudy sky"
+        },
+        {
+            "slug": "river-forest",
+            "file": "media/river-forest.jpg",
+            "alt": "A river winding between grassy banks and pine forest"
+        },
+        {
+            "slug": "fern-rock",
+            "file": "media/fern-rock.jpg",
+            "alt": "Ferns growing around a moss-covered boulder"
+        },
+        {
+            "slug": "valley-wetland",
+            "file": "media/valley-wetland.jpg",
+            "alt": "A green valley with a winding wetland below forested hills"
+        },
+        {
+            "slug": "reflecting-pond",
+            "file": "media/reflecting-pond.jpg",
+            "alt": "A still pond reflecting the surrounding trees"
+        }
+    ],
+    "terms": [
+        {
+            "taxonomy": "focus_area",
+            "slug": "forests",
+            "name": "Forests"
+        },
+        {
+            "taxonomy": "focus_area",
+            "slug": "waters",
+            "name": "Waters"
+        },
+        {
+            "taxonomy": "focus_area",
+            "slug": "communities",
+            "name": "Communities"
+        },
+        {
+            "taxonomy": "category",
+            "slug": "news",
+            "name": "News"
+        }
+    ],
+    "pages": [
+        {
+            "title": "Home",
+            "template": "page-templates/flexible.php",
+            "menu_order": 0
+        },
+        {
+            "title": "About",
+            "content": "Northwater Conservancy works with partners, volunteers and donors to protect the lakes and forests of our mountain region.\n\nEvery project we support is chosen with local experts, planned with the communities it affects and measured after it is finished, so we know what works and can do more of it.\n\nThis is a demonstration site. Northwater Conservancy is a fictional organisation.",
+            "image": "@media:crater-lake",
+            "children": [
+                {
+                    "title": "Our Story",
+                    "content": "Northwater began when a small group of neighbours came together to clean up a single shoreline. Today we fund dozens of projects every year across the region.\n\nWe are still guided by the same idea: people who love a place are its best protectors.",
+                    "image": "@media:hero-cliff-lake",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Financials",
+                    "content": "We publish our annual report and audited accounts every year.\n\nMost of every dollar we raise goes directly to projects on the ground.",
+                    "menu_order": 0
+                }
+            ],
+            "menu_order": 1
+        },
+        {
+            "title": "What We Do",
+            "content": "Northwater Conservancy works with partners, volunteers and donors to restore forests, keep waters clear and help people enjoy the outdoors responsibly.\n\nEvery project we support is chosen with local experts, planned with the communities it affects and measured after it is finished, so we know what works and can do more of it.\n\nThis is a demonstration site. Northwater Conservancy is a fictional organisation.",
+            "children": [
+                {
+                    "title": "Our Work",
+                    "template": "page-templates/flexible.php",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Forests",
+                    "content": "Northwater Conservancy works with partners, volunteers and donors to restore healthy, resilient forests.\n\nEvery project we support is chosen with local experts, planned with the communities it affects and measured after it is finished, so we know what works and can do more of it.\n\nThis is a demonstration site. Northwater Conservancy is a fictional organisation.",
+                    "image": "@media:old-growth-forest",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Waters",
+                    "content": "Northwater Conservancy works with partners, volunteers and donors to keep our lakes and rivers clean and clear.\n\nEvery project we support is chosen with local experts, planned with the communities it affects and measured after it is finished, so we know what works and can do more of it.\n\nThis is a demonstration site. Northwater Conservancy is a fictional organisation.",
+                    "image": "@media:kayaker",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Communities",
+                    "content": "Northwater Conservancy works with partners, volunteers and donors to help people enjoy the outdoors and care for it.\n\nEvery project we support is chosen with local experts, planned with the communities it affects and measured after it is finished, so we know what works and can do more of it.\n\nThis is a demonstration site. Northwater Conservancy is a fictional organisation.",
+                    "image": "@media:ridge-trail",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Our Projects",
+                    "content": "Northwater Conservancy works with partners, volunteers and donors to deliver practical conservation projects.\n\nEvery project we support is chosen with local experts, planned with the communities it affects and measured after it is finished, so we know what works and can do more of it.\n\nThis is a demonstration site. Northwater Conservancy is a fictional organisation.",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Submit a Project",
+                    "content": "Have an idea for a project that would benefit our lakes, forests or trails? We would love to hear about it.\n\nTell us what you want to do, who is involved and what difference it would make, and our team will be in touch.",
+                    "menu_order": 0
+                }
+            ],
+            "menu_order": 2
+        },
+        {
+            "title": "Get Involved",
+            "content": "Northwater Conservancy works with partners, volunteers and donors to give people many ways to make a difference.\n\nEvery project we support is chosen with local experts, planned with the communities it affects and measured after it is finished, so we know what works and can do more of it.\n\nThis is a demonstration site. Northwater Conservancy is a fictional organisation.",
+            "children": [
+                {
+                    "title": "Donate",
+                    "content": "Your gift funds practical projects that protect our lakes and forests.\n\nEvery donation, large or small, makes a difference.",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Become a Member",
+                    "content": "Members give monthly or annually and receive updates on the projects they help fund.",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Support a Project",
+                    "content": "Choose a specific project to support and follow its progress from start to finish.",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Corporate Partners",
+                    "content": "Businesses of every size partner with us to give back to the places their customers and employees love.",
+                    "menu_order": 0
+                },
+                {
+                    "title": "Give Back Program",
+                    "content": "Local businesses invite customers to add a small donation to their purchase. It adds up fast.",
+                    "menu_order": 0
+                }
+            ],
+            "menu_order": 3
+        },
+        {
+            "title": "Events",
+            "content": "Join us for volunteer days, talks, guided walks and our annual celebration.\n\nCheck back soon for upcoming dates.",
+            "children": [
+                {
+                    "title": "Sponsor an Event",
+                    "content": "Sponsoring an event puts your brand in front of a community that cares about the outdoors.",
+                    "menu_order": 0
+                }
+            ],
+            "menu_order": 4
+        },
+        {
+            "title": "News",
+            "menu_order": 5
+        },
+        {
+            "title": "Newsletter",
+            "content": "Sign up for occasional updates on our projects, events and ways to get involved.",
+            "menu_order": 6
+        },
+        {
+            "title": "Media Inquiries",
+            "content": "Journalists can contact our communications team for interviews, images and project information.",
+            "menu_order": 7
+        },
+        {
+            "title": "Careers",
+            "content": "We are a small team with a big mission. Open roles are listed here when available.",
+            "menu_order": 8
+        },
+        {
+            "title": "Photography",
+            "content": "Photography on this demonstration site comes from the WordPress Photo Directory and is released under CC0.",
+            "menu_order": 9
+        },
+        {
+            "title": "Site Map",
+            "content": "Use the menus above and below to find every page on this site.",
+            "menu_order": 10
+        },
+        {
+            "title": "Terms & Conditions",
+            "slug": "terms-and-conditions",
+            "content": "These terms govern your use of this website. By using the site you agree to them.\n\nThis is a demonstration site. The organisation, people and projects named here are fictional.",
+            "menu_order": 11
+        },
+        {
+            "title": "Privacy Policy",
+            "menu_order": 12
+        }
+    ],
+    "posts": [
+        {
+            "type": "post",
+            "title": "Volunteers plant 5,000 seedlings in a single weekend",
+            "date": "2026-11-20 09:00:00",
+            "excerpt": "More than 300 volunteers joined our autumn planting days to restore a burned hillside above the lake.",
+            "content": "More than 300 volunteers joined our autumn planting days to restore a burned hillside above the lake.\n\nProjects like this depend on the generosity of donors and the hard work of volunteers. Thank you to everyone who took part.\n\nNorthwater Conservancy is a fictional organisation created for this demonstration site.",
+            "image": "@media:river-forest",
+            "terms": {
+                "category": [
+                    "news"
+                ]
+            }
+        },
+        {
+            "type": "post",
+            "title": "Wetland restoration brings wildlife back to the valley",
+            "date": "2026-10-28 09:00:00",
+            "excerpt": "Two years after work began, birds and fish are returning to a once-drained wetland.",
+            "content": "Two years after work began, birds and fish are returning to a once-drained wetland.\n\nProjects like this depend on the generosity of donors and the hard work of volunteers. Thank you to everyone who took part.\n\nNorthwater Conservancy is a fictional organisation created for this demonstration site.",
+            "image": "@media:heron-marsh",
+            "terms": {
+                "category": [
+                    "news"
+                ]
+            }
+        },
+        {
+            "type": "post",
+            "title": "New trail stewards programme launches this spring",
+            "date": "2026-10-02 09:00:00",
+            "excerpt": "Our new programme trains volunteers to care for the region’s busiest trails.",
+            "content": "Our new programme trains volunteers to care for the region’s busiest trails.\n\nProjects like this depend on the generosity of donors and the hard work of volunteers. Thank you to everyone who took part.\n\nNorthwater Conservancy is a fictional organisation created for this demonstration site.",
+            "image": "@media:ridge-trail",
+            "terms": {
+                "category": [
+                    "news"
+                ]
+            }
+        },
+        {
+            "type": "post",
+            "title": "Lake clarity improves for the third year running",
+            "date": "2026-09-15 09:00:00",
+            "excerpt": "Monitoring partners report the clearest summer water in a decade.",
+            "content": "Monitoring partners report the clearest summer water in a decade.\n\nProjects like this depend on the generosity of donors and the hard work of volunteers. Thank you to everyone who took part.\n\nNorthwater Conservancy is a fictional organisation created for this demonstration site.",
+            "image": "@media:kayak-lake",
+            "terms": {
+                "category": [
+                    "news"
+                ]
+            }
+        },
+        {
+            "type": "project",
+            "title": "Hillside reforestation",
+            "date": "2026-12-01 09:00:00",
+            "excerpt": "Replanting native trees on a slope cleared by wildfire.",
+            "content": "Replanting native trees on a slope cleared by wildfire.\n\nProjects like this depend on the generosity of donors and the hard work of volunteers. Thank you to everyone who took part.\n\nNorthwater Conservancy is a fictional organisation created for this demonstration site.",
+            "image": "@media:fern-rock",
+            "terms": {
+                "focus_area": [
+                    "forests"
+                ]
+            }
+        },
+        {
+            "type": "project",
+            "title": "Shoreline clean-up",
+            "date": "2026-12-02 09:00:00",
+            "excerpt": "Removing litter and invasive plants along ten miles of shoreline.",
+            "content": "Removing litter and invasive plants along ten miles of shoreline.\n\nProjects like this depend on the generosity of donors and the hard work of volunteers. Thank you to everyone who took part.\n\nNorthwater Conservancy is a fictional organisation created for this demonstration site.",
+            "image": "@media:flooded-tree",
+            "terms": {
+                "focus_area": [
+                    "waters"
+                ]
+            }
+        },
+        {
+            "type": "project",
+            "title": "Valley wetland restoration",
+            "date": "2026-12-03 09:00:00",
+            "excerpt": "Reconnecting a stream to its historic floodplain.",
+            "content": "Reconnecting a stream to its historic floodplain.\n\nProjects like this depend on the generosity of donors and the hard work of volunteers. Thank you to everyone who took part.\n\nNorthwater Conservancy is a fictional organisation created for this demonstration site.",
+            "image": "@media:valley-wetland",
+            "terms": {
+                "focus_area": [
+                    "waters"
+                ]
+            }
+        },
+        {
+            "type": "project",
+            "title": "Accessible lakeside trail",
+            "date": "2026-12-04 09:00:00",
+            "excerpt": "Building a step-free trail so everyone can reach the water.",
+            "content": "Building a step-free trail so everyone can reach the water.\n\nProjects like this depend on the generosity of donors and the hard work of volunteers. Thank you to everyone who took part.\n\nNorthwater Conservancy is a fictional organisation created for this demonstration site.",
+            "image": "@media:reflecting-pond",
+            "terms": {
+                "focus_area": [
+                    "communities"
+                ]
+            }
+        }
+    ],
+    "fields": {
+        "options": {
+            "header_cta": {
+                "title": "Donate Now",
+                "url": "@url:page:get-involved/donate",
+                "target": ""
+            },
+            "signup_heading": "Join Our Community",
+            "signup_text": "Keep up with news & events",
+            "signup_link": {
+                "title": "Sign Up",
+                "url": "@url:page:newsletter",
+                "target": ""
+            },
+            "social_links": [
+                {
+                    "network": "instagram",
+                    "url": "https://www.instagram.com/"
+                },
+                {
+                    "network": "facebook",
+                    "url": "https://www.facebook.com/"
+                },
+                {
+                    "network": "linkedin",
+                    "url": "https://www.linkedin.com/"
+                }
+            ],
+            "address": "100 Shoreline Way\nLakeview, ST 00000",
+            "phone": "(555) 010-2040",
+            "tax_id": "00-0000000",
+            "credit_link": {
+                "title": "Site by SDBX Studio",
+                "url": "https://sdbxstudio.com/",
+                "target": ""
+            }
+        },
+        "page:home": {
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_carousel",
+                    "slides": [
+                        {
+                            "heading": "Protecting the places we love",
+                            "text": "We fund practical projects that keep our mountain lakes clear and our forests healthy.",
+                            "image": "@media:hero-snow-lake",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:about",
+                                "target": ""
+                            }
+                        },
+                        {
+                            "heading": "Healthy forests, clear water",
+                            "text": "From replanting hillsides to restoring wetlands, our work starts on the ground.",
+                            "image": "@media:hero-cliff-lake",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:what-we-do",
+                                "target": ""
+                            }
+                        },
+                        {
+                            "heading": "Join a community that cares",
+                            "text": "Volunteers, donors and partners make every project possible.",
+                            "image": "@media:valley-lake",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:get-involved",
+                                "target": ""
+                            }
+                        }
+                    ],
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "statement",
+                    "heading": "Mission",
+                    "statement": "At Northwater, we bring people together to protect and restore our lakes and forests, for everyone to enjoy.",
+                    "link": {
+                        "title": "About Us",
+                        "url": "@url:page:about",
+                        "target": ""
+                    },
+                    "image": "@media:lakeside-hiker",
+                    "video": "",
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "statement",
+                    "heading": "What We Do",
+                    "statement": "We partner with communities, scientists and local agencies to fund projects that make a lasting difference.",
+                    "link": "",
+                    "image": "",
+                    "video": "",
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "focus_areas",
+                    "heading": "Our focus areas",
+                    "areas": [
+                        {
+                            "title": "Forests",
+                            "text": "Restoring healthy, resilient forests that store carbon and shelter wildlife.",
+                            "image": "@media:old-growth-forest",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:what-we-do/forests",
+                                "target": ""
+                            },
+                            "variation": "forest"
+                        },
+                        {
+                            "title": "Waters",
+                            "text": "Keeping lakes and rivers clean, clear and full of life.",
+                            "image": "@media:kayaker",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:what-we-do/waters",
+                                "target": ""
+                            },
+                            "variation": "lake"
+                        },
+                        {
+                            "title": "Communities",
+                            "text": "Helping people enjoy the outdoors and take care of it.",
+                            "image": "@media:ridge-trail",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:what-we-do/communities",
+                                "target": ""
+                            },
+                            "variation": "experience"
+                        }
+                    ],
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "stats",
+                    "heading": "Our Impact",
+                    "stats": [
+                        {
+                            "value": "48",
+                            "label": "Projects funded"
+                        },
+                        {
+                            "value": "12",
+                            "label": "Miles of shoreline"
+                        },
+                        {
+                            "value": "300",
+                            "label": "Volunteers"
+                        },
+                        {
+                            "value": "15",
+                            "label": "Years"
+                        }
+                    ],
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "link_list",
+                    "heading": "Be part of the future",
+                    "image": "@media:snowy-peaks",
+                    "items": [
+                        {
+                            "link": {
+                                "title": "Donate Now",
+                                "url": "@url:page:get-involved/donate",
+                                "target": ""
+                            },
+                            "image": "@media:crater-lake"
+                        },
+                        {
+                            "link": {
+                                "title": "Support A Project",
+                                "url": "@url:page:get-involved/support-a-project",
+                                "target": ""
+                            },
+                            "image": "@media:forest-trail"
+                        },
+                        {
+                            "link": {
+                                "title": "Join Our Give Back Program",
+                                "url": "@url:page:get-involved/give-back-program",
+                                "target": ""
+                            },
+                            "image": "@media:harbor"
+                        },
+                        {
+                            "link": {
+                                "title": "Sponsor An Event",
+                                "url": "@url:page:events/sponsor-an-event",
+                                "target": ""
+                            },
+                            "image": "@media:kayak-shore"
+                        }
+                    ],
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "latest_posts",
+                    "heading": "What’s New",
+                    "link": {
+                        "title": "View All Posts",
+                        "url": "@url:page:news",
+                        "target": ""
+                    },
+                    "category": "",
+                    "count": "4",
+                    "anchor": ""
+                }
+            ]
+        },
+        "page:what-we-do/our-work": {
+            "sections": [
+                {
+                    "acf_fc_layout": "page_hero",
+                    "heading": "Our work",
+                    "text": "We fund and deliver projects that protect forests, restore waters and help people connect with the outdoors. Here is where your support goes.",
+                    "image": "@media:rolling-hills",
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "statement",
+                    "heading": "",
+                    "statement": "We focus on practical projects with clear goals, measurable results and strong local partners.",
+                    "link": "",
+                    "image": "",
+                    "video": "",
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "focus_areas",
+                    "heading": "Our focus areas",
+                    "areas": [
+                        {
+                            "title": "Forests",
+                            "text": "Restoring healthy, resilient forests that store carbon and shelter wildlife.",
+                            "image": "@media:old-growth-forest",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:what-we-do/forests",
+                                "target": ""
+                            },
+                            "variation": "forest"
+                        },
+                        {
+                            "title": "Waters",
+                            "text": "Keeping lakes and rivers clean, clear and full of life.",
+                            "image": "@media:kayaker",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:what-we-do/waters",
+                                "target": ""
+                            },
+                            "variation": "lake"
+                        },
+                        {
+                            "title": "Communities",
+                            "text": "Helping people enjoy the outdoors and take care of it.",
+                            "image": "@media:ridge-trail",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:what-we-do/communities",
+                                "target": ""
+                            },
+                            "variation": "experience"
+                        }
+                    ],
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "statement",
+                    "heading": "",
+                    "statement": "See every project we support across the region, from small trail repairs to major restorations.",
+                    "link": {
+                        "title": "All Projects",
+                        "url": "@url:page:what-we-do/our-projects",
+                        "target": ""
+                    },
+                    "image": "",
+                    "video": "",
+                    "anchor": ""
+                },
+                {
+                    "acf_fc_layout": "projects",
+                    "heading": "Projects that need your support",
+                    "link": {
+                        "title": "View All",
+                        "url": "@url:archive:project",
+                        "target": ""
+                    },
+                    "selection": "",
+                    "focus_area": "",
+                    "count": "6",
+                    "anchor": ""
+                }
+            ]
+        }
+    },
+    "menus": [
+        {
+            "name": "Primary",
+            "location": "primary",
+            "items": [
+                {
+                    "page": "about",
+                    "children": [
+                        {
+                            "page": "about/our-story"
+                        },
+                        {
+                            "page": "about/financials"
+                        }
+                    ]
+                },
+                {
+                    "page": "what-we-do",
+                    "children": [
+                        {
+                            "page": "what-we-do/our-work"
+                        },
+                        {
+                            "page": "what-we-do/forests"
+                        },
+                        {
+                            "page": "what-we-do/waters"
+                        },
+                        {
+                            "page": "what-we-do/communities"
+                        },
+                        {
+                            "page": "what-we-do/our-projects"
+                        },
+                        {
+                            "page": "what-we-do/submit-a-project"
+                        }
+                    ]
+                },
+                {
+                    "page": "get-involved",
+                    "children": [
+                        {
+                            "page": "get-involved/donate"
+                        },
+                        {
+                            "page": "get-involved/become-a-member"
+                        },
+                        {
+                            "page": "get-involved/support-a-project"
+                        },
+                        {
+                            "page": "get-involved/corporate-partners"
+                        },
+                        {
+                            "page": "get-involved/give-back-program"
+                        }
+                    ]
+                },
+                {
+                    "page": "events",
+                    "children": [
+                        {
+                            "page": "events/sponsor-an-event"
+                        }
+                    ]
+                },
+                {
+                    "page": "news"
+                }
+            ]
+        },
+        {
+            "name": "What We Do",
+            "location": "footer_what_we_do",
+            "items": [
+                {
+                    "page": "what-we-do/our-work"
+                },
+                {
+                    "page": "what-we-do/forests"
+                },
+                {
+                    "page": "what-we-do/waters"
+                },
+                {
+                    "page": "what-we-do/communities"
+                },
+                {
+                    "page": "what-we-do/our-projects"
+                }
+            ]
+        },
+        {
+            "name": "Get Involved",
+            "location": "footer_ways_to_give",
+            "items": [
+                {
+                    "page": "get-involved/donate"
+                },
+                {
+                    "page": "get-involved/become-a-member"
+                },
+                {
+                    "page": "get-involved/support-a-project"
+                },
+                {
+                    "page": "get-involved/corporate-partners"
+                },
+                {
+                    "page": "get-involved/give-back-program"
+                }
+            ]
+        },
+        {
+            "name": "Legal",
+            "location": "footer",
+            "items": [
+                {
+                    "page": "media-inquiries"
+                },
+                {
+                    "page": "careers"
+                },
+                {
+                    "page": "photography"
+                },
+                {
+                    "page": "site-map"
+                },
+                {
+                    "page": "terms-and-conditions"
+                }
+            ]
+        }
+    ]
+}

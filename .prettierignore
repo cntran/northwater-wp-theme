@@ -1,0 +1,8 @@
+assets/dist
+dist
+vendor
+node_modules
+acf-json
+*.php
+package-lock.json
+composer.lock

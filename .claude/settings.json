@@ -1,0 +1,44 @@
+{
+    "permissions": {
+        "allow": [
+            "Bash(npm run build)",
+            "Bash(npm run test:*)",
+            "Bash(npm test)",
+            "Bash(npm run lint:js)",
+            "Bash(npm run ensure:push-ignore)",
+            "Bash(composer check)",
+            "Bash(composer test)",
+            "Bash(composer lint)",
+            "Bash(composer phpcs)",
+            "Bash(vendor/bin/phpunit:*)",
+            "Bash(vendor/bin/phpcs:*)",
+            "Bash(wp option get:*)",
+            "Bash(wp theme list:*)",
+            "Bash(wp plugin list:*)",
+            "Bash(wp plugin is-active:*)",
+            "Bash(wp post list:*)",
+            "Bash(wp core version:*)"
+        ],
+        "ask": [
+            "Bash(npm install:*)",
+            "Bash(composer require:*)",
+            "Bash(git push:*)",
+            "Bash(wp theme activate:*)",
+            "Bash(wp media regenerate:*)"
+        ],
+        "deny": [
+            "Bash(wp db reset:*)",
+            "Bash(wp db drop:*)",
+            "Bash(wp db import:*)",
+            "Bash(wp db query:*)",
+            "Bash(wp search-replace:*)",
+            "Bash(wp plugin install:*)",
+            "Bash(wp plugin update:*)",
+            "Bash(wp plugin delete:*)",
+            "Bash(wp core update:*)",
+            "Bash(wp core download:*)",
+            "Read(./.env)",
+            "Read(./.env.*)"
+        ]
+    }
+}

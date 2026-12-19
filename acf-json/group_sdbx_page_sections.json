@@ -1,0 +1,939 @@
+{
+    "key": "group_sdbx_page_sections",
+    "title": "Page Sections",
+    "fields": [
+        {
+            "key": "field_sdbx_sections",
+            "label": "Sections",
+            "name": "sections",
+            "type": "flexible_content",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layouts": {
+                "layout_sdbx_page_hero": {
+                    "key": "layout_sdbx_page_hero",
+                    "name": "page_hero",
+                    "label": "Page hero",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_page_hero_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "Short label shown as the page heading. Leave empty to use the page title.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_page_hero"
+                        },
+                        {
+                            "key": "field_sdbx_page_hero_text",
+                            "label": "Intro",
+                            "name": "text",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "rows": 4,
+                            "new_lines": "",
+                            "maxlength": "",
+                            "parent_layout": "layout_sdbx_page_hero"
+                        },
+                        {
+                            "key": "field_sdbx_page_hero_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "instructions": "Leave empty to use the featured image. Wide landscape photo, at least 2400px wide.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "id",
+                            "library": "all",
+                            "preview_size": "medium",
+                            "mime_types": "jpg,jpeg,png,webp",
+                            "parent_layout": "layout_sdbx_page_hero"
+                        },
+                        {
+                            "key": "field_sdbx_page_hero_anchor",
+                            "label": "Anchor ID",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional. Lets links jump to this section, e.g. #impact.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_page_hero"
+                        }
+                    ],
+                    "min": "",
+                    "max": "1"
+                },
+                "layout_sdbx_hero_carousel": {
+                    "key": "layout_sdbx_hero_carousel",
+                    "name": "hero_carousel",
+                    "label": "Hero carousel",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_hero_carousel_slides",
+                            "label": "Slides",
+                            "name": "slides",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_hero_carousel_slide_heading",
+                                    "label": "Heading",
+                                    "name": "heading",
+                                    "type": "text",
+                                    "instructions": "The first slide's heading is the page's main heading.",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_sdbx_hero_carousel_slides"
+                                },
+                                {
+                                    "key": "field_sdbx_hero_carousel_slide_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 3,
+                                    "new_lines": "",
+                                    "parent_repeater": "field_sdbx_hero_carousel_slides"
+                                },
+                                {
+                                    "key": "field_sdbx_hero_carousel_slide_image",
+                                    "label": "Background image",
+                                    "name": "image",
+                                    "type": "image",
+                                    "instructions": "Landscape photo, at least 2400px wide. Text sits over the left side.",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "mime_types": "jpg,jpeg,png,webp",
+                                    "parent_repeater": "field_sdbx_hero_carousel_slides"
+                                },
+                                {
+                                    "key": "field_sdbx_hero_carousel_slide_link",
+                                    "label": "Button",
+                                    "name": "link",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array",
+                                    "parent_repeater": "field_sdbx_hero_carousel_slides"
+                                }
+                            ],
+                            "button_label": "Add slide",
+                            "min": 1,
+                            "max": 6,
+                            "layout": "block",
+                            "collapsed": "field_sdbx_hero_carousel_slide_heading",
+                            "pagination": 0,
+                            "parent_layout": "layout_sdbx_hero_carousel"
+                        },
+                        {
+                            "key": "field_sdbx_hero_carousel_anchor",
+                            "label": "Anchor ID",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional. Lets links jump to this section, e.g. #impact.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_hero_carousel"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_statement": {
+                    "key": "layout_sdbx_statement",
+                    "name": "statement",
+                    "label": "Statement",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_statement_heading",
+                            "label": "Label",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "Short label, e.g. Mission. Leave empty to centre the statement.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_statement"
+                        },
+                        {
+                            "key": "field_sdbx_statement_statement",
+                            "label": "Statement",
+                            "name": "statement",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "rows": 4,
+                            "new_lines": "",
+                            "parent_layout": "layout_sdbx_statement"
+                        },
+                        {
+                            "key": "field_sdbx_statement_link",
+                            "label": "Button",
+                            "name": "link",
+                            "type": "link",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "parent_layout": "layout_sdbx_statement"
+                        },
+                        {
+                            "key": "field_sdbx_statement_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "instructions": "Optional. Shown on the left; the text moves to the right.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "mime_types": "jpg,jpeg,png,webp",
+                            "parent_layout": "layout_sdbx_statement"
+                        },
+                        {
+                            "key": "field_sdbx_statement_video",
+                            "label": "Video",
+                            "name": "video",
+                            "type": "oembed",
+                            "instructions": "Optional YouTube or Vimeo URL. Adds a play button to the image.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "height": "",
+                            "parent_layout": "layout_sdbx_statement"
+                        },
+                        {
+                            "key": "field_sdbx_statement_anchor",
+                            "label": "Anchor ID",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional. Lets links jump to this section, e.g. #impact.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_statement"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_focus_areas": {
+                    "key": "layout_sdbx_focus_areas",
+                    "name": "focus_areas",
+                    "label": "Focus areas",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_focus_areas_heading",
+                            "label": "Heading (screen readers only)",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "Not shown on screen; describes the section for screen reader users.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_focus_areas"
+                        },
+                        {
+                            "key": "field_sdbx_focus_areas_areas",
+                            "label": "Areas",
+                            "name": "areas",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_focus_area_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "instructions": "Shown after \"The\", e.g. Forest.",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_sdbx_focus_areas_areas"
+                                },
+                                {
+                                    "key": "field_sdbx_focus_area_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 3,
+                                    "new_lines": "",
+                                    "parent_repeater": "field_sdbx_focus_areas_areas"
+                                },
+                                {
+                                    "key": "field_sdbx_focus_area_image",
+                                    "label": "Image",
+                                    "name": "image",
+                                    "type": "image",
+                                    "instructions": "Portrait or square photo.",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "mime_types": "jpg,jpeg,png,webp",
+                                    "parent_repeater": "field_sdbx_focus_areas_areas"
+                                },
+                                {
+                                    "key": "field_sdbx_focus_area_link",
+                                    "label": "Button",
+                                    "name": "link",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array",
+                                    "parent_repeater": "field_sdbx_focus_areas_areas"
+                                },
+                                {
+                                    "key": "field_sdbx_focus_area_variation",
+                                    "label": "Colour",
+                                    "name": "variation",
+                                    "type": "select",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "choices": {
+                                        "forest": "Forest (green)",
+                                        "lake": "Lake (teal)",
+                                        "experience": "Experience (red)"
+                                    },
+                                    "default_value": "forest",
+                                    "return_format": "value",
+                                    "ui": 0,
+                                    "allow_null": 0,
+                                    "multiple": 0,
+                                    "parent_repeater": "field_sdbx_focus_areas_areas"
+                                }
+                            ],
+                            "button_label": "Add area",
+                            "min": 1,
+                            "max": 3,
+                            "layout": "block",
+                            "collapsed": "field_sdbx_focus_area_title",
+                            "pagination": 0,
+                            "parent_layout": "layout_sdbx_focus_areas"
+                        },
+                        {
+                            "key": "field_sdbx_focus_areas_anchor",
+                            "label": "Anchor ID",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional. Lets links jump to this section, e.g. #impact.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_focus_areas"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_stats": {
+                    "key": "layout_sdbx_stats",
+                    "name": "stats",
+                    "label": "Statistics",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_stats_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_stats"
+                        },
+                        {
+                            "key": "field_sdbx_stats_stats",
+                            "label": "Statistics",
+                            "name": "stats",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_stat_value",
+                                    "label": "Number",
+                                    "name": "value",
+                                    "type": "text",
+                                    "instructions": "e.g. 120, $2M, 15+",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "40",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_sdbx_stats_stats"
+                                },
+                                {
+                                    "key": "field_sdbx_stat_label",
+                                    "label": "Label",
+                                    "name": "label",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "60",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_sdbx_stats_stats"
+                                }
+                            ],
+                            "button_label": "Add statistic",
+                            "min": 1,
+                            "max": 4,
+                            "layout": "table",
+                            "collapsed": "",
+                            "pagination": 0,
+                            "parent_layout": "layout_sdbx_stats"
+                        },
+                        {
+                            "key": "field_sdbx_stats_anchor",
+                            "label": "Anchor ID",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional. Lets links jump to this section, e.g. #impact.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_stats"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_link_list": {
+                    "key": "layout_sdbx_link_list",
+                    "name": "link_list",
+                    "label": "Link list",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_link_list_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_link_list"
+                        },
+                        {
+                            "key": "field_sdbx_link_list_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "mime_types": "jpg,jpeg,png,webp",
+                            "parent_layout": "layout_sdbx_link_list"
+                        },
+                        {
+                            "key": "field_sdbx_link_list_items",
+                            "label": "Links",
+                            "name": "items",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_link_list_item_link",
+                                    "label": "Link",
+                                    "name": "link",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array",
+                                    "parent_repeater": "field_sdbx_link_list_items"
+                                },
+                                {
+                                    "key": "field_sdbx_link_list_item_image",
+                                    "label": "Hover image",
+                                    "name": "image",
+                                    "type": "image",
+                                    "instructions": "Optional. Replaces the main image while this link is hovered or focused.",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "mime_types": "jpg,jpeg,png,webp",
+                                    "parent_repeater": "field_sdbx_link_list_items"
+                                }
+                            ],
+                            "button_label": "Add link",
+                            "min": 1,
+                            "max": 8,
+                            "layout": "table",
+                            "collapsed": "",
+                            "pagination": 0,
+                            "parent_layout": "layout_sdbx_link_list"
+                        },
+                        {
+                            "key": "field_sdbx_link_list_anchor",
+                            "label": "Anchor ID",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional. Lets links jump to this section, e.g. #impact.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_link_list"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_latest_posts": {
+                    "key": "layout_sdbx_latest_posts",
+                    "name": "latest_posts",
+                    "label": "Latest news",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_latest_posts_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_latest_posts"
+                        },
+                        {
+                            "key": "field_sdbx_latest_posts_link",
+                            "label": "Button",
+                            "name": "link",
+                            "type": "link",
+                            "instructions": "e.g. \"View all posts\" linking to the news page.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "parent_layout": "layout_sdbx_latest_posts"
+                        },
+                        {
+                            "key": "field_sdbx_latest_posts_category",
+                            "label": "Category",
+                            "name": "category",
+                            "type": "taxonomy",
+                            "instructions": "Optional. Leave empty for all posts.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "taxonomy": "category",
+                            "field_type": "select",
+                            "allow_null": 1,
+                            "add_term": 0,
+                            "save_terms": 0,
+                            "load_terms": 0,
+                            "return_format": "id",
+                            "multiple": 0,
+                            "parent_layout": "layout_sdbx_latest_posts"
+                        },
+                        {
+                            "key": "field_sdbx_latest_posts_count",
+                            "label": "Number of posts",
+                            "name": "count",
+                            "type": "number",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": 6,
+                            "min": 3,
+                            "max": 12,
+                            "step": 1,
+                            "parent_layout": "layout_sdbx_latest_posts"
+                        },
+                        {
+                            "key": "field_sdbx_latest_posts_anchor",
+                            "label": "Anchor ID",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional. Lets links jump to this section, e.g. #impact.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_latest_posts"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_projects": {
+                    "key": "layout_sdbx_projects",
+                    "name": "projects",
+                    "label": "Projects",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_projects_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_projects"
+                        },
+                        {
+                            "key": "field_sdbx_projects_link",
+                            "label": "Button",
+                            "name": "link",
+                            "type": "link",
+                            "instructions": "e.g. \"View all\" linking to the projects list.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "parent_layout": "layout_sdbx_projects"
+                        },
+                        {
+                            "key": "field_sdbx_projects_selection",
+                            "label": "Projects",
+                            "name": "selection",
+                            "type": "relationship",
+                            "instructions": "Optional. Pick projects and their order. Leave empty to show the latest.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "post_type": [
+                                "project"
+                            ],
+                            "post_status": [
+                                "publish"
+                            ],
+                            "taxonomy": "",
+                            "filters": [
+                                "search",
+                                "taxonomy"
+                            ],
+                            "return_format": "id",
+                            "min": "",
+                            "max": 12,
+                            "elements": [
+                                "featured_image"
+                            ],
+                            "parent_layout": "layout_sdbx_projects"
+                        },
+                        {
+                            "key": "field_sdbx_projects_focus_area",
+                            "label": "Focus area",
+                            "name": "focus_area",
+                            "type": "taxonomy",
+                            "instructions": "Used when no projects are picked. Leave empty for all.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "taxonomy": "focus_area",
+                            "field_type": "select",
+                            "allow_null": 1,
+                            "add_term": 0,
+                            "save_terms": 0,
+                            "load_terms": 0,
+                            "return_format": "id",
+                            "multiple": 0,
+                            "parent_layout": "layout_sdbx_projects"
+                        },
+                        {
+                            "key": "field_sdbx_projects_count",
+                            "label": "Number of projects",
+                            "name": "count",
+                            "type": "number",
+                            "instructions": "Used when no projects are picked.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": 6,
+                            "min": 3,
+                            "max": 12,
+                            "step": 1,
+                            "parent_layout": "layout_sdbx_projects"
+                        },
+                        {
+                            "key": "field_sdbx_projects_anchor",
+                            "label": "Anchor ID",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional. Lets links jump to this section, e.g. #impact.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_sdbx_projects"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                }
+            },
+            "button_label": "Add section",
+            "min": "",
+            "max": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/flexible.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+        "the_content"
+    ],
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1797565070
+}

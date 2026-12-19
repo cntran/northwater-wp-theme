@@ -1,0 +1,36 @@
+# Files excluded from `npm run release` (dist/<theme>/ and the zip).
+# For LocalWP pushes, config/push-ignore.txt does the same job.
+/.git
+/.github
+/.claude
+/.gitignore
+/.distignore
+/.editorconfig
+/.nvmrc
+/.eslintrc.json
+/.prettierrc.json
+/.prettierignore
+/.phpunit.cache
+/CLAUDE.md
+/README.md
+/node_modules
+/vendor
+/dist
+/resources
+/tests
+/docs
+/scripts
+/tools
+/seed
+/.build
+/config
+/package.json
+/package-lock.json
+/composer.json
+/composer.lock
+/tailwind.config.js
+/postcss.config.js
+/phpcs.xml.dist
+/phpunit.xml.dist
+*.map
+.DS_Store

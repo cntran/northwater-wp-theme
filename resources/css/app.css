@@ -1,0 +1,313 @@
+/*
+ * Tailwind entry point. Compiled to assets/dist/css/app.css by
+ * `npm run dev` / `npm run build` (scripts/build.mjs).
+ *
+ * Prefer utility classes in templates. Use @layer components only for
+ * patterns that repeat across many templates or that style HTML you don't
+ * control (WYSIWYG output, wp_nav_menu markup).
+ *
+ * Colours, fonts and sizes come from tailwind.config.js tokens only.
+ */
+
+/*
+ * Outfit variable font (SIL Open Font License, assets/fonts/OFL.txt),
+ * Latin subset. Preloaded in inc/assets.php.
+ */
+@font-face {
+    font-family: 'Outfit';
+    src: url('../../fonts/outfit-latin-var.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        @apply scroll-smooth;
+    }
+
+    body {
+        @apply font-sans text-body tracking-body text-black;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        @apply text-balance;
+    }
+
+    :focus-visible {
+        @apply outline outline-2 outline-offset-2 outline-secondary;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+    }
+}
+
+@layer components {
+    .container-site {
+        @apply mx-auto w-full max-w-site px-gutter;
+    }
+
+    /* Small uppercase label above or instead of a heading. */
+    .eyebrow {
+        @apply text-title font-bold uppercase tracking-heading;
+    }
+
+    /* Buttons: template-parts/components/button.php. Figma Buttons sheet 970:4707. */
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 px-[0.75em] py-[0.35em] text-button font-bold uppercase tracking-label transition-colors;
+    }
+    .btn--primary {
+        @apply bg-primary text-white hover:bg-primary-dark;
+    }
+    .btn--light {
+        @apply bg-white text-primary hover:bg-divider;
+    }
+    /* Forest and Experience use their dark shade: white text on the base
+       shade fails WCAG AA (3.8:1 and 4.4:1). See docs/content-model.md. */
+    .btn--forest {
+        @apply bg-forest-dark text-white hover:brightness-90;
+    }
+    .btn--lake {
+        @apply bg-lake text-white hover:bg-lake-dark;
+    }
+    .btn--experience {
+        @apply bg-experience-dark text-white hover:brightness-90;
+    }
+
+    /* Underlined text link ("Read more"): template-parts/components/text-link.php */
+    .text-link {
+        @apply inline-block border-b-5 border-secondary pb-2 text-body font-bold uppercase tracking-label transition-colors hover:border-primary;
+    }
+
+    /* Round carousel control (51px in Figma). */
+    .carousel-btn {
+        @apply inline-flex h-[2.5em] w-[2.5em] items-center justify-center rounded-full bg-primary text-white transition-opacity hover:bg-primary-dark disabled:opacity-40;
+    }
+    .carousel-btn[hidden] {
+        @apply hidden;
+    }
+
+    /* Rich text from the editor or ACF WYSIWYG fields */
+    .wysiwyg > * + * {
+        @apply mt-5;
+    }
+    .wysiwyg h2 {
+        @apply mt-10 text-title font-semibold;
+    }
+    .wysiwyg h3 {
+        @apply mt-8 text-button font-semibold;
+    }
+    .wysiwyg a {
+        @apply text-primary underline underline-offset-4 hover:no-underline;
+    }
+    .wysiwyg ul {
+        @apply list-disc pl-6;
+    }
+    .wysiwyg ol {
+        @apply list-decimal pl-6;
+    }
+    .wysiwyg blockquote {
+        @apply border-l-5 border-accent pl-6 italic;
+    }
+    .wysiwyg img {
+        @apply h-auto max-w-full;
+    }
+
+    /*
+     * Primary navigation: template-parts/site/header.php + js/modules/nav.js.
+     * Below xl the menu is a full-width panel; from xl it is a horizontal bar
+     * with dropdowns that open on hover, focus or the chevron button.
+     */
+    .nav-toggle {
+        @apply relative h-10 w-10;
+    }
+    .nav-toggle__bar,
+    .nav-toggle__bar::before,
+    .nav-toggle__bar::after {
+        @apply absolute left-2 block h-0.5 w-6 bg-current transition-transform content-[''];
+    }
+    .nav-toggle__bar {
+        @apply top-1/2;
+    }
+    .nav-toggle__bar::before {
+        @apply -top-2 left-0;
+    }
+    .nav-toggle__bar::after {
+        @apply left-0 top-2;
+    }
+    [aria-expanded='true'] .nav-toggle__bar {
+        @apply bg-transparent;
+    }
+    [aria-expanded='true'] .nav-toggle__bar::before {
+        @apply top-0 rotate-45;
+    }
+    [aria-expanded='true'] .nav-toggle__bar::after {
+        @apply top-0 -rotate-45;
+    }
+
+    .site-nav {
+        @apply absolute inset-x-0 top-full hidden max-h-[calc(100vh-100%)] overflow-y-auto bg-primary text-white xl:static xl:block xl:max-h-none xl:overflow-visible xl:bg-transparent xl:text-current;
+    }
+    .site-nav.is-open {
+        @apply block;
+    }
+    .site-nav__menu {
+        @apply flex flex-col px-gutter py-6 xl:flex-row xl:items-stretch xl:gap-[clamp(1rem,2.5vw,3.5rem)] xl:p-0;
+    }
+    .site-nav__menu > li {
+        @apply relative flex flex-wrap items-center justify-between border-b border-white/20 xl:-mx-[0.6em] xl:border-0 xl:px-[0.6em];
+    }
+    .site-nav__menu > li > a {
+        @apply block py-3 text-body font-bold uppercase tracking-heading xl:py-2;
+    }
+    /* Current section. Below xl (white on blue panel) it is underlined, as
+       light blue on blue is too low in contrast for small text. */
+    .site-nav__menu > .current-menu-item > a,
+    .site-nav__menu > .current-menu-ancestor > a,
+    .site-nav__menu > .current-page-ancestor > a {
+        @apply underline decoration-accent decoration-2 underline-offset-8 xl:text-secondary xl:no-underline;
+    }
+    .submenu-toggle {
+        @apply inline-flex h-11 w-11 items-center justify-center xl:ml-1 xl:h-6 xl:w-6;
+    }
+    .submenu-toggle svg {
+        @apply h-auto w-4 transition-transform;
+    }
+    .submenu-toggle[aria-expanded='true'] svg {
+        @apply rotate-180;
+    }
+    .site-nav__menu .sub-menu {
+        @apply hidden w-full pb-4 pl-4 xl:absolute xl:left-0 xl:top-full xl:z-10 xl:w-max xl:min-w-[20rem] xl:max-w-[36rem] xl:bg-primary xl:p-[clamp(1.25rem,1.9vw,2rem)] xl:text-white;
+    }
+    .site-nav__menu .sub-menu.is-open {
+        @apply block;
+    }
+    .site-nav__menu .sub-menu a {
+        @apply block py-2 text-body font-semibold decoration-accent decoration-2 underline-offset-8 hover:underline xl:py-[0.45em] xl:text-title xl:font-normal xl:tracking-body xl:hover:text-accent xl:hover:no-underline;
+    }
+    .site-nav__menu .sub-menu .current-menu-item > a {
+        @apply underline xl:text-accent xl:no-underline;
+    }
+    /* The open top-level item gets the dropdown's background, like a tab. */
+    .site-nav__menu > li.is-open {
+        @apply xl:bg-primary xl:text-accent;
+    }
+
+    /* Header logo: 137px wide at 1728px, about 76px on phones. */
+    .site-logo img {
+        @apply block h-auto w-[clamp(4.75rem,7.9vw,8.5625rem)];
+    }
+    .site-logo--footer img {
+        @apply w-[clamp(6rem,7.9vw,8.5625rem)];
+    }
+
+    /* Hidden slides: the [hidden] attribute must beat the slide's flex class. */
+    .hero-carousel [data-slide][hidden] {
+        @apply hidden;
+    }
+
+    /* Hero carousel dots: a filled circle, with a white centre when current. */
+    .carousel-dot {
+        @apply relative;
+    }
+    .carousel-dot[aria-current='true']::after {
+        @apply absolute left-1/2 top-1/2 h-[0.3em] w-[0.3em] -translate-x-1/2 -translate-y-1/2 rounded-full bg-white content-[''];
+    }
+
+    /*
+     * Focus areas (js/modules/focus-areas.js). From lg the active area's
+     * photo covers the whole row and its text appears; the others dim.
+     */
+    /*
+     * Fit big type to its column, so it never overflows even when the
+     * fallback font (wider than Outfit) is in use.
+     */
+    .focus-area__content,
+    .stat {
+        container-type: inline-size;
+    }
+    .focus-area__name {
+        font-size: min(theme('fontSize.headline.0'), 15cqi);
+        line-height: theme('fontSize.headline.1.lineHeight');
+    }
+    .stat__value {
+        font-size: min(theme('fontSize.stat.0'), 52cqi);
+        line-height: theme('fontSize.stat.1.lineHeight');
+    }
+
+    .focus-area__media {
+        @apply transition-[opacity,left,width] duration-500;
+    }
+    .focus-area.is-active .focus-area__media {
+        @apply lg:left-0 lg:w-full;
+    }
+    .focus-areas.has-active .focus-area:not(.is-active) .focus-area__media {
+        @apply lg:opacity-0;
+    }
+    .focus-areas.has-active .focus-area:not(.is-active) .focus-area__title {
+        @apply lg:opacity-60;
+    }
+    .focus-area__body {
+        @apply lg:opacity-0;
+    }
+    .focus-area.is-active .focus-area__body {
+        @apply lg:opacity-100;
+    }
+    .focus-area__line {
+        @apply opacity-0 transition-opacity duration-300;
+    }
+    .focus-area.is-active .focus-area__line {
+        @apply opacity-100;
+    }
+
+    /* Video modal: template-parts/flexible/statement.php */
+    .video-modal {
+        @apply w-[min(90vw,75rem)] max-w-none bg-transparent p-0 backdrop:bg-black/80;
+    }
+    .video-modal__frame {
+        @apply aspect-video w-full bg-black;
+    }
+    .video-modal__frame iframe {
+        @apply h-full w-full;
+    }
+    .video-modal__close {
+        @apply ml-auto flex h-11 w-11 items-center justify-center text-[2.5rem] leading-none text-white;
+    }
+
+    /* Reveal on scroll: add .reveal to any element (js/modules/reveal.js) */
+    .js .reveal {
+        @apply translate-y-6 opacity-0 transition duration-700 ease-out;
+    }
+    .js .reveal.is-visible {
+        @apply translate-y-0 opacity-100;
+    }
+
+    /* Pagination: sdbx_pagination() */
+    .sdbx-pagination .nav-links {
+        @apply mt-12 flex flex-wrap items-center gap-2;
+    }
+    .sdbx-pagination .page-numbers {
+        @apply px-3 py-2 font-semibold hover:bg-divider;
+    }
+    .sdbx-pagination .page-numbers.current {
+        @apply bg-primary text-white;
+    }
+}

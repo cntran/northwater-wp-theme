@@ -1,0 +1,36 @@
+{
+    "name": "sdbxstudio/northwater-theme",
+    "description": "Northwater Conservancy WordPress theme (portfolio demo)",
+    "type": "wordpress-theme",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "brain/monkey": "^2.6",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "php-parallel-lint/php-parallel-lint": "^1.4",
+        "phpunit/phpunit": "^10.5",
+        "wp-coding-standards/wpcs": "^3.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        },
+        "platform": {
+            "php": "8.1.23"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "lint": "parallel-lint -p php --exclude vendor --exclude node_modules .",
+        "phpcs": "phpcs",
+        "phpcbf": "phpcbf",
+        "test": "phpunit",
+        "check": [
+            "@lint",
+            "@phpcs",
+            "@test"
+        ]
+    }
+}

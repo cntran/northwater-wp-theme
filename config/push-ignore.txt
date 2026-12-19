@@ -1,0 +1,34 @@
+# Rules this theme keeps in the site's .wpe-push-ignore (LocalWP -> WP Engine).
+#
+# Written into a managed block by scripts/ensure-push-ignore.mjs (on npm
+# install/dev/build) and inc/push-ignore.php (on theme activation, local
+# sites only). Edit here, never inside the block in .wpe-push-ignore.
+#
+# These are rsync exclude patterns, relative to the site root (app/public):
+#   /path/      one folder, anchored to the site root
+#   name/       a folder with that name anywhere
+# {{theme_path}} is replaced with this theme's path, e.g. wp-content/themes/sdbx-theme.
+# Lines starting with # in this file are not copied.
+
+node_modules/
+/{{theme_path}}/resources/
+/{{theme_path}}/tests/
+/{{theme_path}}/docs/
+/{{theme_path}}/scripts/
+/{{theme_path}}/tools/
+/{{theme_path}}/seed/
+/{{theme_path}}/config/
+/{{theme_path}}/vendor/
+/{{theme_path}}/dist/
+/{{theme_path}}/assets/dist/**.map
+/{{theme_path}}/.*
+/{{theme_path}}/CLAUDE.md
+/{{theme_path}}/README.md
+/{{theme_path}}/package.json
+/{{theme_path}}/package-lock.json
+/{{theme_path}}/composer.json
+/{{theme_path}}/composer.lock
+/{{theme_path}}/tailwind.config.js
+/{{theme_path}}/postcss.config.js
+/{{theme_path}}/phpcs.xml.dist
+/{{theme_path}}/phpunit.xml.dist

@@ -1,0 +1,36 @@
+{
+    "name": "northwater-theme",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Northwater Conservancy WordPress theme (portfolio demo)",
+    "license": "GPL-2.0-or-later",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "postinstall": "node scripts/ensure-push-ignore.mjs",
+        "ensure:push-ignore": "node scripts/ensure-push-ignore.mjs",
+        "predev": "node scripts/ensure-push-ignore.mjs",
+        "dev": "node scripts/build.mjs --watch",
+        "prebuild": "node scripts/ensure-push-ignore.mjs",
+        "build": "node scripts/build.mjs",
+        "release": "bash scripts/release.sh",
+        "new-project": "bash scripts/new-project.sh",
+        "lint:js": "eslint resources/js scripts tests/js tools",
+        "format": "prettier --write .",
+        "test": "npm run test:js && composer test",
+        "test:js": "node --test \"tests/js/**/*.test.mjs\"",
+        "test:smoke": "bash tests/smoke/smoke.sh",
+        "check:pages": "node tools/browser/check.mjs",
+        "screenshot": "node tools/browser/screenshot.mjs",
+        "seed": "tools/wp eval-file tools/seed/apply.php seed/site.json"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.4.22",
+        "esbuild": "^0.28.2",
+        "eslint": "^8.57.1",
+        "postcss": "^8.5.6",
+        "prettier": "^2.8.8",
+        "tailwindcss": "~3.4.18"
+    }
+}
