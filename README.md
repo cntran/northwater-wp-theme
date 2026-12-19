@@ -4,6 +4,8 @@ A portfolio demo: a custom WordPress theme for **Northwater Conservancy**, a
 fictional nonprofit that protects mountain lakes and forests. The organisation,
 people, projects and copy are invented; the photos are CC0.
 
+**Live demo:** [https://cntran.github.io/northwater-wp-theme/](https://cntran.github.io/northwater-wp-theme/)
+
 ![Northwater homepage on desktop](docs/screenshots/home-desktop.jpg)
 
 <img src="docs/screenshots/home-mobile.jpg" alt="Northwater homepage on a phone" width="300">
