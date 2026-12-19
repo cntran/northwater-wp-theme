@@ -421,12 +421,7 @@
             ],
             "address": "100 Shoreline Way\nLakeview, ST 00000",
             "phone": "(555) 010-2040",
-            "tax_id": "00-0000000",
-            "credit_link": {
-                "title": "Site by SDBX Studio",
-                "url": "https://sdbxstudio.com/",
-                "target": ""
-            }
+            "tax_id": "00-0000000"
         },
         "page:home": {
             "sections": [

@@ -31,24 +31,24 @@ module.exports = {
             current: 'currentColor',
             white: '#ffffff',
             black: '#000000',
-            // Brand deep blue-green: buttons, footer, header CTA.
+            // Brand deep aubergine: buttons, footer, header CTA.
             primary: {
-                DEFAULT: '#1c3f4f',
+                DEFAULT: '#3b2140',
                 // Footer mountains and primary button hover.
-                dark: '#132f3c',
+                dark: '#2a1630',
             },
-            // Mid teal: underlines, active nav, stat.
-            secondary: '#3c8a83',
-            // Light sea-glass: icons, footer headings, highlight rows.
-            accent: '#9fcfc5',
-            // Pale divider lines.
-            divider: '#dde8e6',
-            // Stat amber (4.4:1 on white, for large numbers).
-            gold: '#b0661c',
-            // Focus areas. `dark` = hover.
-            forest: { DEFAULT: '#4e7a2a', dark: '#3f6322' },
-            lake: { DEFAULT: '#1d6a86', dark: '#17566d' },
-            experience: { DEFAULT: '#b0533b', dark: '#8f4230' },
+            // Terracotta: underlines, active nav, stat (5:1 on white).
+            secondary: '#b4532a',
+            // Soft apricot: icons, footer headings, highlight rows (on dark only).
+            accent: '#f2c4a0',
+            // Pale blush divider lines.
+            divider: '#efe3dc',
+            // Deep rust for large stat numbers (6.6:1 on white).
+            highlight: '#9b3d1f',
+            // Focus areas, white text on each (6:1+). `dark` = hover.
+            forest: { DEFAULT: '#56691d', dark: '#435218' },
+            lake: { DEFAULT: '#36588a', dark: '#2b466f' },
+            experience: { DEFAULT: '#8c3a5e', dark: '#722f4c' },
         },
         fontFamily: {
             // Outfit (SIL Open Font License), self-hosted from assets/fonts.

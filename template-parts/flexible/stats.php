@@ -3,7 +3,7 @@
  * Flexible layout: stats.
  *
  * Large numbers with labels under a mountain ridge. Number colours cycle
- * through gold, secondary and primary, as in the design.
+ * through highlight, secondary and primary, as in the design.
  *
  * @package SDBX_Theme
  *
@@ -19,7 +19,7 @@ if ( ! $sdbx_stats ) {
 
 $sdbx_id      = sdbx_section_id( $args );
 $sdbx_heading = trim( (string) ( $sdbx_fields['heading'] ?? '' ) );
-$sdbx_colors  = array( 'text-gold', 'text-secondary', 'text-gold', 'text-primary' );
+$sdbx_colors  = array( 'text-highlight', 'text-secondary', 'text-highlight', 'text-primary' );
 ?>
 <section id="<?php echo esc_attr( $sdbx_id ); ?>" class="stats pb-[clamp(2rem,4vw,4rem)]" <?php echo '' !== $sdbx_heading ? 'aria-labelledby="' . esc_attr( $sdbx_id . '-title' ) . '"' : ''; ?>>
 	<div class="bg-gradient-to-b from-divider/40 to-divider text-white" aria-hidden="true">

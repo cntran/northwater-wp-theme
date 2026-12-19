@@ -10,13 +10,13 @@ Defined only in `tailwind.config.js` (no hex values in templates or CSS).
 
 | Token | Hex | Use | Contrast |
 |---|---|---|---|
-| `primary` | #1c3f4f | Buttons, footer, header button | White on it 11.2:1 |
-| `primary-dark` | #132f3c | Footer mountains, button hover | White on it 14.0:1 |
-| `secondary` | #3c8a83 | Underlines, active nav, logo mark, stat | 4.1:1 on white (large text and graphics only) |
-| `accent` | #9fcfc5 | Icons and headings on the footer | 6.5:1 on `primary` |
-| `divider` | #dde8e6 | Divider lines | — |
-| `gold` | #b0661c | Stat numbers | 4.4:1 on white (large text) |
-| `forest`, `lake`, `experience` | #4e7a2a, #1d6a86, #b0533b | Focus-area panels | White on them 5.1–6.1:1 |
+| `primary` | #3b2140 | Buttons, footer, header button | White on it 14.2:1 |
+| `primary-dark` | #2a1630 | Footer mountains, button hover | White on it 16.7:1 |
+| `secondary` | #b4532a | Underlines, active nav, logo mark, stat | 5.0:1 on white |
+| `accent` | #f2c4a0 | Icons and headings on the footer | 8.9:1 on `primary` |
+| `divider` | #efe3dc | Divider lines | — |
+| `highlight` | #9b3d1f | Stat numbers, donate underline | 6.6:1 on white |
+| `forest`, `lake`, `experience` | #56691d, #36588a, #8c3a5e | Focus-area panels | White on them 6.1–7.3:1 |
 
 Each focus-area colour has a `dark` hover shade.
 

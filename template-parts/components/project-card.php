@@ -51,7 +51,7 @@ $sdbx_border  = $sdbx_borders[ sdbx_project_variant( $sdbx_post ) ] ?? '';
 			<?php esc_html_e( 'View project', 'sdbx-theme' ); ?><span class="sr-only">: <?php echo esc_html( $sdbx_title ); ?></span>
 		</a>
 		<?php if ( $sdbx_donate ) : ?>
-			<a <?php echo sdbx_link_attributes( $sdbx_donate, 'text-link border-gold' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in sdbx_link_attributes(). ?>>
+			<a <?php echo sdbx_link_attributes( $sdbx_donate, 'text-link border-highlight' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in sdbx_link_attributes(). ?>>
 				<?php esc_html_e( 'Donate now', 'sdbx-theme' ); ?><span class="sr-only">: <?php echo esc_html( $sdbx_title ); ?></span>
 			</a>
 		<?php endif; ?>

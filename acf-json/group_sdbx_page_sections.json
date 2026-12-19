@@ -432,9 +432,9 @@
                                         "id": ""
                                     },
                                     "choices": {
-                                        "forest": "Forest (green)",
-                                        "lake": "Lake (teal)",
-                                        "experience": "Experience (red)"
+                                        "forest": "Forest (olive)",
+                                        "lake": "Lake (slate blue)",
+                                        "experience": "Experience (berry)"
                                     },
                                     "default_value": "forest",
                                     "return_format": "value",
